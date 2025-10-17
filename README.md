@@ -3,7 +3,7 @@ README.md
 
 
 ```markdown
-# Landing Page de Cafetería
+# Landing Page de Peliculas
 
 Este proyecto es una landing page para una cafetería ficticia, desarrollada como ejercicio del bootcamp de desarrollo web. El objetivo principal fue practicar la maquetación con HTML5 y CSS3, aplicando buenas prácticas de estructura semántica, estilos responsive y organización de archivos.
 
