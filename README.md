@@ -43,7 +43,7 @@ git clone [https://github.com/PaulaGarabaya/Peliculas.git](https://github.com/Pa
 ### 🌐 Proyecto desplegado
 
 Puedes ver el proyecto online en:  
-[https://github.com/PaulaGarabaya/Peliculas](https://github.com/PaulaGarabaya/Peliculas)
+https://paulagarabaya.github.io/Peliculas/
 
 ## 📚 Lecciones aprendidas
 
