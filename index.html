@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peliculas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Películas</h1>
+    </header>
+    <main>
+       <section>
+            <p>«El secreto de las películas es que son una ilusión»</p>
+            <br>
+            <p>-George Lucas</p>
+       </section> 
+        <section class="cuerpo">
+            <h3>Introduce una película</h3>
+            <form id="myForm">
+                <ul>
+                    <label for="titulo">Titulo:</label>
+                    <li><input type="text" id="titulo" placeholder="Escribe el titulo"></li>
+                    <label for="año">Año:</label>
+                    <li><input type="number" id="año" maxlength="4" placeholder="Año" ></li>
+                    <label for="descripcion">Descripcion:</label>
+                    <li><input type="text" id="descripcion" placeholder="Escribe la descripcion"></li>
+                    <label for="url">Foto:</label>
+                    <li><input type="url" id="foto" placeholder="Añade el url para una foto"></li>
+                    <label for="selector">Genero:</label>
+                    <li><select id="genero" name="select">
+                        <option value="Terror">Terror</option>
+                        <option value="Accion">Accion</option>
+                        <option value="Comedia">Comedia</option>
+                        <option value="Romantico">Romantico</option>
+                        <option value="Ciencia ficción">Ciencia ficción</option>
+
+                    </select></li>
+                    <button class="botonForm" type="submit">Guardar</button>
+                </ul>
+            </form>
+            
+            <div class="filtro">
+                <h4>Encuentra la película por el genero:</h4>
+                <select id="generoFiltro" name="select">
+                    <option value="Terror">Terror</option>
+                    <option value="Accion">Accion</option>
+                    <option value="Comedia">Comedia</option>
+                    <option value="Romantico">Romantico</option>
+                    <option value="Ciencia ficción">Ciencia ficción</option>
+                </select>
+                <button class="botonFiltar">Filtrar</button>
+            </div>
+            <h3>Listado de peliculas</h3>
+            <table id="tabla">
+                <thead>
+                    <tr>
+                        <th>Título</th>
+                        <th>Año</th>
+                        <th class="descripcion_tabla">Descripcion</th>
+                        <th>Foto</th>
+                        <th>Genero</th>
+                        <th>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <h5>peliculas</h5>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Lora:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Lora:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Lora:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+  --font-light: 300;
+  --font-normal: 400;
+  --font-bold: 700;
+  --bg: #0e1a1f;
+  --color-second: #000000;
+  --color-tabla: #528cff;
+  --color-white: #fd4848;
+  --accent: #000000;
+}
+
+/* Reset */
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/*Mis CSS*/
+
+html{
+  height: 100%;
+}
+
+body{
+  font-style: var(--font-normal);
+  background-color: var(--color-second);
+  /*background-image: url(assets/cintaPeli.PNG); /* 1. Añade la imagen */
+ /* background-repeat: no-repeat; /* 2. Evita que la imagen se repita */
+  /*background-position: center; /* 3. Centra la imagen */
+ /* background-size: cover; 4. Escala la imagen para que cubra todo el área*/
+}
+
+header{
+  height: 100px;  
+}
+  
+h1, h3, h4{
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px var(--color-white), 0 0 10px var(--color-white), 0 0 20px var(--color-white);
+
+}
+p{
+  /* text-align: center; */
+  color: white;
+  background-image: url(assets/starwars.jpeg);
+  background-size: contain;                   /* 🧩 Hace que cubra toda la pantalla */
+  background-repeat: no-repeat;             /* 🚫 Evita que se repita */
+  background-position: center;              /* 🎯 Centra la imagen */
+  background-attachment: fixed;      
+    padding: 150px 100px;     /* 🔹 Aumenta el tamaño del área */
+
+}
+p, label, input, select, button {
+  font-family: "Lato", sans-serif;
+}
+h1{
+  text-align: center;
+  font-style: var(--font-bold);
+  font-size: 50px;
+  color: var(--color-white);
+  margin-top: 40px;
+  margin-bottom: 40px;
+  padding: 20px;
+   box-shadow: 0 0 5px var(--color-tabla), 0 0 10px var(--color-tabla), 0 0 20px var(--color-tabla), 0 0 40px var(--color-tabla), 0 0 80px var(--color-tabla);
+
+}
+
+main{
+  width: 90%;
+  flex-grow: 1;
+  margin-top: 20px;
+  max-width: 1200px;
+  margin: 40px auto;
+  line-height: 1.6;  
+
+}
+
+h3{
+  font-size: 30px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  color: var(--color-white);
+
+}
+
+.cuerpo{
+  padding: 10px 10px 10px 10px ;
+  border-bottom: var(--color-white);
+  border-top: var(--color-tabla);
+  border-left: solid var(--color-tabla);
+  border-right: solid var(--color-white);
+  /* box-shadow: 0 0 5px var(--color-tabla), 0 0 10px var(--color-tabla), 0 0 20px var(--color-tabla), 0 0 40px var(--color-tabla), 0 0 80px var(--color-tabla); */
+}
+
+/*Formulario*/
+
+#myForm{ 
+  background-color: 
+  var(--color-tabla); 
+  margin-top: 20px; 
+  font-size: 20px; 
+  margin: 0 auto; /* Centra horizontalmente */
+  display: block;
+  margin-bottom: 20px;  
+
+} 
+
+#myForm:hover {
+  box-shadow: 0 0 5px var(--color-tabla), 0 0 10px var(--color-tabla), 0 0 20px var(--color-tabla), 0 0 40px var(--color-tabla), 0 0 80px var(--color-tabla);
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #fff;
+}
+
+form { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 25px; 
+    max-width: 600px; 
+    background: white; 
+    padding: 15px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 10px rgb(0, 0, 0, 0.15); 
+    margin-bottom: 20px; 
+    line-height: 1.5; 
+  }
+
+input, select{ 
+      width: 90%; /* Ancho deseado */ 
+      height: 20px; 
+      border-radius: 8px; 
+      padding: 10px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      transition: all 0.3s ease;
+    }
+
+label {
+  font-weight: var(--font-bold);
+  color: var(--bg);
+}
+
+
+#descripcion{ 
+  height: 40px; 
+}
+
+input:focus, select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 5px var(--accent);
+  outline: none;
+  transition: all 0.3s ease;
+
+}
+
+button{
+  width: fit-content;
+  align-self: flex-end;
+  color: var(--color-white);
+  background-color: var(--accent);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+  box-shadow: 10px var(--color-white);
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--color-tabla);
+}
+
+/*FILTRO*/
+
+h4{
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: var(--color-white);
+}
+
+.filtrar{
+  margin-top: 30px;
+  
+}
+
+.botonFiltar{ 
+  cursor: pointer;
+}
+
+
+/*TABLA*/
+
+table {
+  margin: 0 auto;
+  font-family: "Roboto", sans-serif;
+  margin-top: 20px;
+  width: 1300px;
+  border-collapse: collapse;
+  background: var(--color-tabla);
+  margin-bottom: 50px;
+  border-color: black;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 5px var(--color-tabla), 0 0 10px var(--color-tabla), 0 0 20px var(--color-tabla), 0 0 40px var(--color-tabla), 0 0 80px var(--color-tabla);
+
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+th {
+  background-color: var(--color-second);
+  color: var(--color-white);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+tr:hover {
+  background-color: rgba(0,0,0,0.05);
+}
+
+td img {
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+td img:hover {
+  transform: scale(1.05);
+}
+
+footer{
+  background-color: var(--color-second);
+  padding: 20px;
+}
+
+/* Media queries */
+
+@media (max-width: 1024px) {
+  main {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  form {
+    max-width: 90%;
+    padding: 20px;
+  }
+  table {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+    header {
+    height: 80px;
+    background-size: cover;
+  }
+  form {
+    max-width: 100%;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 15px;
+  }
+  .botonForm {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+         header {
+    height: auto;
+    background-image: none;
+    background-color: var(--color-second);
+    padding: 10px 0;
+  }
+  main {
+    margin: 10px;
+    text-align: left;
+  }
+
+  form {
+    padding: 10px;
+    gap: 8px;
+  }
+  table {
+    font-size: 12px;
+    width: 100%;
+    overflow-x: auto;
+    display: block;
+  }
+}
